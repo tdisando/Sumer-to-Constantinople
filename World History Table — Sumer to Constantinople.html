@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<!-- saved from url=(0075)file:///C:/Users/begra/Downloads/World_History_Sumer_to_Constantinople.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>World History Table — Sumer to Constantinople</title>
+<style>
+  :root {
+    --color-background-primary: #ffffff;
+    --color-background-secondary: #f5f4ef;
+    --color-background-tertiary: #eeede8;
+    --color-text-primary: #1a1a18;
+    --color-text-secondary: #6b6b67;
+    --color-border-tertiary: rgba(0,0,0,0.12);
+    --color-border-secondary: rgba(0,0,0,0.22);
+    --border-radius-md: 8px;
+    --border-radius-lg: 12px;
+    --font-sans: system-ui, -apple-system, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-background-primary: #1c1c1a;
+      --color-background-secondary: #252523;
+      --color-background-tertiary: #2e2e2b;
+      --color-text-primary: #e8e6dc;
+      --color-text-secondary: #9c9a92;
+      --color-border-tertiary: rgba(255,255,255,0.1);
+      --color-border-secondary: rgba(255,255,255,0.18);
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: var(--font-sans);
+    background: var(--color-background-primary);
+    color: var(--color-text-primary);
+    padding: 1.5rem;
+  }
+  h1 {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 4px;
+    color: var(--color-text-primary);
+  }
+  .subtitle {
+    font-size: 13px;
+    color: var(--color-text-secondary);
+    margin-bottom: 1.2rem;
+  }
+  .ht { overflow-x: auto; width: 100%; }
+  table {
+    border-collapse: collapse;
+    font-size: 12px;
+    width: 100%;
+    table-layout: fixed;
+  }
+  th {
+    background: var(--color-background-secondary);
+    color: var(--color-text-secondary);
+    font-weight: 500;
+    font-size: 11px;
+    padding: 8px 6px;
+    text-align: left;
+    border: 0.5px solid var(--color-border-tertiary);
+    white-space: nowrap;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+  }
+  th.era-col {
+    width: 110px;
+    background: var(--color-background-tertiary);
+    color: var(--color-text-primary);
+    font-size: 12px;
+    font-weight: 500;
+  }
+  td {
+    padding: 7px 6px;
+    border: 0.5px solid var(--color-border-tertiary);
+    vertical-align: top;
+    line-height: 1.4;
+    color: var(--color-text-primary);
+    font-size: 11px;
+  }
+  td.era {
+    background: var(--color-background-tertiary);
+    font-weight: 500;
+    font-size: 11px;
+    color: var(--color-text-secondary);
+    white-space: nowrap;
+  }
+  tr:hover td { background: var(--color-background-secondary); }
+  .pill {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 500;
+    margin: 1px 0;
+    line-height: 1.5;
+  }
+  .p-mes { background: #FAEEDA; color: #633806; }
+  .p-lev { background: #FAECE7; color: #712B13; }
+  .p-per { background: #EEEDFE; color: #3C3489; }
+  .p-gre { background: #E1F5EE; color: #085041; }
+  .p-rom { background: #E6F1FB; color: #0C447C; }
+  .p-ara { background: #FCEBEB; color: #791F1F; }
+  .p-byz { background: #FBEAF0; color: #72243E; }
+  .p-eur { background: #EAF3DE; color: #27500A; }
+  .p-chi { background: #F1EFE8; color: #444441; }
+  @media (prefers-color-scheme: dark) {
+    .p-mes { background: #633806; color: #FAC775; }
+    .p-lev { background: #712B13; color: #F5C4B3; }
+    .p-per { background: #3C3489; color: #CECBF6; }
+    .p-gre { background: #085041; color: #9FE1CB; }
+    .p-rom { background: #0C447C; color: #B5D4F4; }
+    .p-ara { background: #791F1F; color: #F7C1C1; }
+    .p-byz { background: #72243E; color: #F4C0D1; }
+    .p-eur { background: #27500A; color: #C0DD97; }
+    .p-chi { background: #444441; color: #D3D1C7; }
+  }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  button.fb {
+    font-size: 11px;
+    padding: 4px 10px;
+    border-radius: 4px;
+    border: 0.5px solid var(--color-border-secondary);
+    background: var(--color-background-primary);
+    color: var(--color-text-secondary);
+    cursor: pointer;
+    font-family: var(--font-sans);
+  }
+  button.fb.active {
+    background: var(--color-background-secondary);
+    color: var(--color-text-primary);
+    font-weight: 500;
+  }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+    font-size: 11px;
+  }
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .legend-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 2px;
+  }
+</style>
+</head>
+<body>
+<h1>World History — Sumer to Constantinople</h1>
+<p class="subtitle">Chronological table · oldest to youngest · click era filters to narrow view</p>
+
+<div class="legend">
+  <div class="legend-item"><div class="legend-dot p-mes"></div><span>Mesopotamia</span></div>
+  <div class="legend-item"><div class="legend-dot p-lev"></div><span>Levant</span></div>
+  <div class="legend-item"><div class="legend-dot p-per"></div><span>Persia</span></div>
+  <div class="legend-item"><div class="legend-dot p-gre"></div><span>Egypt / Greece</span></div>
+  <div class="legend-item"><div class="legend-dot p-rom"></div><span>Rome</span></div>
+  <div class="legend-item"><div class="legend-dot p-byz"></div><span>Byzantium</span></div>
+  <div class="legend-item"><div class="legend-dot p-ara"></div><span>Arab / Islam</span></div>
+  <div class="legend-item"><div class="legend-dot p-eur"></div><span>West Europe</span></div>
+  <div class="legend-item"><div class="legend-dot p-chi"></div><span>India / Asia</span></div>
+</div>
+
+<div class="filter-bar" id="filters"><button class="fb active">All eras</button><button class="fb">Ancient</button><button class="fb">Classical</button><button class="fb">Late Antique</button><button class="fb">Medieval</button><button class="fb">Medieval→Early Modern</button><button class="fb">Early Modern</button></div>
+
+<div class="ht">
+<table id="htable">
+<thead>
+<tr>
+  <th class="era-col">Period / Date</th>
+  <th>Mesopotamia<br><span style="font-weight:400;font-size:10px">Sumer · Akkad · Babylon · Assyria</span></th>
+  <th>Levant<br><span style="font-weight:400;font-size:10px">Canaan · Israel · Phoenicia · Syria</span></th>
+  <th>Persia / Iran<br><span style="font-weight:400;font-size:10px">Elam · Achaemenid · Sassanid</span></th>
+  <th>Egypt<br><span style="font-weight:400;font-size:10px">Old · Middle · New Kingdom</span></th>
+  <th>Greece<br><span style="font-weight:400;font-size:10px">City-states · Hellenism</span></th>
+  <th>Rome / Italy<br><span style="font-weight:400;font-size:10px">Republic · Empire</span></th>
+  <th>Byzantium<br><span style="font-weight:400;font-size:10px">Eastern Rome · Constantinople</span></th>
+  <th>Arab / Islam<br><span style="font-weight:400;font-size:10px">Arabia · Caliphates · Ottomans</span></th>
+  <th>West Europe<br><span style="font-weight:400;font-size:10px">Gaul · Francia · England · HRE</span></th>
+  <th>India / Asia<br><span style="font-weight:400;font-size:10px">Indus · Maurya · Gupta · China</span></th>
+</tr>
+</thead>
+<tbody id="tbody"><tr><td class="era">c.3500–3000 BCE<br><span style="font-size:9px;opacity:.6">Ancient</span></td><td><span class="pill p-mes">Sumerian city-states emerge (Uruk, Ur, Eridu). Cuneiform writing invented. First temples (ziggurats).</span></td><td><span class="pill p-lev">Early Canaanite settlements. Byblos active as trading port.</span></td><td><span class="pill p-per">Proto-Elamite civilization in Susa.</span></td><td><span class="pill p-gre">Pre-dynastic Egypt. Upper &amp; Lower Egypt. Hieroglyphic writing develops.</span></td><td></td><td></td><td></td><td></td><td><span class="pill p-eur">Megalithic monuments (Stonehenge begun ~3000 BCE). Copper Age Europe.</span></td><td><span class="pill p-chi">Indus Valley civilization begins (Harappa, Mohenjo-daro). Early Chinese Neolithic cultures.</span></td></tr><tr><td class="era">c.3000–2350 BCE<br><span style="font-size:9px;opacity:.6">Ancient</span></td><td><span class="pill p-mes">Early Dynastic period. City-states war. Epic of Gilgamesh origins. Sumer at peak.</span></td><td><span class="pill p-lev">Bronze Age Canaan. Trade with Egypt and Mesopotamia.</span></td><td><span class="pill p-per">Elamite kingdom flourishes.</span></td><td><span class="pill p-gre">Old Kingdom: great pyramids of Giza (~2560 BCE). Pharaoh as god-king.</span></td><td><span class="pill p-gre">Early Bronze Age Aegean. Cycladic culture.</span></td><td></td><td></td><td></td><td><span class="pill p-eur">Bell-beaker culture spreads. Stonehenge evolves.</span></td><td><span class="pill p-chi">Indus Valley at peak. Earliest Chinese writing (oracle bones era approaching).</span></td></tr><tr><td class="era">c.2350–2100 BCE<br><span style="font-size:9px;opacity:.6">Ancient</span></td><td><span class="pill p-mes">Akkadian Empire (Sargon of Akkad) — first true empire. Collapses ~2154 BCE. Ur III dynasty rises.</span></td><td><span class="pill p-lev">Canaanite city-states under Akkadian influence.</span></td><td><span class="pill p-per">Akkadian dominance over Elam.</span></td><td><span class="pill p-gre">First Intermediate Period. Central power weakens.</span></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="era">c.2100–1700 BCE<br><span style="font-size:9px;opacity:.6">Ancient</span></td><td><span class="pill p-mes">Ur III dynasty (Sumerian renaissance). Falls to Amorites. Old Babylonian period begins.</span></td><td><span class="pill p-lev">Abraham tradition (biblical). Amorite migrations reshape Levant.</span></td><td><span class="pill p-per">Elamites sack Ur ~2004 BCE.</span></td><td><span class="pill p-gre">Middle Kingdom: reunification, stability, arts flourish.</span></td><td><span class="pill p-gre">Middle Bronze Age. Minoan Crete at peak.</span></td><td></td><td></td><td></td><td><span class="pill p-eur">Bronze Age Europe. Nordic Bronze Age begins.</span></td><td><span class="pill p-chi">Indus Valley declines. Vedic peoples enter India.</span></td></tr><tr><td class="era">c.1700–1200 BCE<br><span style="font-size:9px;opacity:.6">Ancient</span></td><td><span class="pill p-mes">Hammurabi of Babylon (~1754 BCE) — famous law code. Hittites sack Babylon ~1595 BCE. Assyria rises.</span></td><td><span class="pill p-lev">Exodus tradition (debated ~1300–1200 BCE). Ugarit flourishes. Phoenician alphabet develops.</span></td><td><span class="pill p-per">Hittite empire rivals Egypt. Battle of Kadesh ~1274 BCE.</span></td><td><span class="pill p-gre">New Kingdom: Thutmose III, Akhenaten (monotheism), Ramesses II. Egypt at peak power.</span></td><td><span class="pill p-gre">Mycenaean Greece at peak. Linear B writing. Trojan War (~1200 BCE, traditional).</span></td><td></td><td></td><td></td><td><span class="pill p-eur">Bronze Age collapse affects all Mediterranean ~1200 BCE.</span></td><td><span class="pill p-chi">Shang dynasty China. Vedic civilization spreads in India.</span></td></tr><tr><td class="era">c.1200–800 BCE<br><span style="font-size:9px;opacity:.6">Ancient</span></td><td><span class="pill p-mes">Bronze Age collapse. Assyria re-emerges as dominant power.</span></td><td><span class="pill p-lev">Israel &amp; Judah kingdoms form. King David ~1000 BCE, Solomon's Temple ~960 BCE. Phoenicians found Carthage ~814 BCE.</span></td><td></td><td><span class="pill p-gre">Third Intermediate Period. Egypt declines. Libyan and Nubian pharaohs.</span></td><td><span class="pill p-gre">Greek Dark Ages. Population collapse. Then: city-states re-emerge. Homer composes Iliad &amp; Odyssey (~800 BCE).</span></td><td><span class="pill p-rom">Early Italian settlements. Proto-Roman Latins.</span></td><td></td><td></td><td><span class="pill p-eur">Iron Age Europe. Celtic cultures spread.</span></td><td><span class="pill p-chi">Zhou dynasty China begins ~1046 BCE. Iron Age India.</span></td></tr><tr><td class="era">c.800–550 BCE<br><span style="font-size:9px;opacity:.6">Ancient</span></td><td><span class="pill p-mes">Neo-Assyrian Empire peaks — brutal, effective. Sack of Jerusalem 586 BCE (Babylonians). Babylon under Nebuchadnezzar II.</span></td><td><span class="pill p-lev">Assyria destroys Israel 722 BCE. Babylon destroys Judah 586 BCE. Jewish exile in Babylon.</span></td><td><span class="pill p-per">Median Empire. Cyrus II prepares to unify Persia.</span></td><td><span class="pill p-gre">Late Period. Assyrian invasion. Then briefly independent.</span></td><td><span class="pill p-gre">Greek city-states flourish. Colonization across Mediterranean. Athens, Sparta, Corinth rise. Olympic games 776 BCE.</span></td><td><span class="pill p-rom">Rome founded (traditional 753 BCE). Kingdom of Rome. Etruscan influence.</span></td><td></td><td></td><td><span class="pill p-eur">Celtic Iron Age peaks. Hallstatt culture.</span></td><td><span class="pill p-chi">Spring &amp; Autumn period China. Confucius born ~551 BCE. Buddha born ~563 BCE.</span></td></tr><tr><td class="era">c.550–330 BCE<br><span style="font-size:9px;opacity:.6">Classical</span></td><td><span class="pill p-mes">Achaemenid Persia rules Babylon after 539 BCE. Babylon declines.</span></td><td><span class="pill p-lev">Jews return from exile. Second Temple built ~515 BCE. Region under Persia.</span></td><td><span class="pill p-per">Achaemenid Empire (Cyrus, Darius, Xerxes) — largest empire yet. Zoroastrianism as state religion.</span></td><td><span class="pill p-gre">Under Persian rule (525 BCE). Brief independence. Alexander conquers 332 BCE.</span></td><td><span class="pill p-gre">Classical Athens: democracy, philosophy (Socrates, Plato, Aristotle). Persian Wars (Marathon 490, Thermopylae 480 BCE). Peloponnesian War. Philip II of Macedon unifies Greece.</span></td><td><span class="pill p-rom">Roman Republic. Twelve Tables law. Expansion in Italy. Gallic sack of Rome 390 BCE.</span></td><td></td><td></td><td><span class="pill p-eur">Gauls (Celts) dominant in West Europe. Germanic tribes in north.</span></td><td><span class="pill p-chi">Persian Wars touch Ionian Greeks. Warring States China. Maurya Empire forming in India.</span></td></tr><tr><td class="era">c.330–100 BCE<br><span style="font-size:9px;opacity:.6">Classical</span></td><td><span class="pill p-mes">Alexander conquers Persia &amp; Babylon 331 BCE. Seleucid Empire inherits region.</span></td><td><span class="pill p-lev">Under Alexander then Seleucids. Maccabean revolt ~165 BCE — Hanukkah origins.</span></td><td><span class="pill p-per">Seleucid Empire. Parthians (Arsacids) take Persia ~247 BCE onward.</span></td><td><span class="pill p-gre">Ptolemaic Kingdom (Greek rulers). Alexandria becomes world's greatest city. Library of Alexandria.</span></td><td><span class="pill p-gre">Hellenistic age. Greek culture spreads across Asia. Alexander's empire fragments.</span></td><td><span class="pill p-rom">Rome defeats Carthage (Punic Wars 264–146 BCE). Dominates Mediterranean. Late Republic tensions rise.</span></td><td></td><td></td><td><span class="pill p-eur">Rome conquers Gaul (by Caesar 58–50 BCE). Germanic tribes resist.</span></td><td><span class="pill p-chi">Maurya Empire (Ashoka ~268 BCE) — Buddhism spreads. Qin unifies China 221 BCE. Han dynasty 206 BCE.</span></td></tr><tr><td class="era">c.100 BCE–100 CE<br><span style="font-size:9px;opacity:.6">Classical</span></td><td><span class="pill p-mes">Under Parthian Empire.</span></td><td><span class="pill p-lev">Roman province of Judaea. Jesus of Nazareth born ~6–4 BCE, crucified ~30 CE. Jewish revolts.</span></td><td><span class="pill p-per">Parthian Empire at peak. Wars with Rome.</span></td><td><span class="pill p-gre">Cleopatra VII — end of Ptolemies. Roman province after 30 BCE.</span></td><td><span class="pill p-gre">Roman province of Achaea. Greek culture dominates Roman intellectual life.</span></td><td><span class="pill p-rom">Julius Caesar assassinated 44 BCE. Augustus — first Emperor 27 BCE. Pax Romana begins. Roman Empire at height.</span></td><td></td><td><span class="pill p-ara">Arabia: tribal confederacies. Nabataean kingdom (Petra).</span></td><td><span class="pill p-eur">Roman Gaul, Britannia occupied 43 CE. Germania resists (Teutoburg Forest 9 CE). Belgium = Gallia Belgica.</span></td><td><span class="pill p-chi">Han dynasty China flourishes. Silk Road opens. Buddhism spreads to Southeast Asia.</span></td></tr><tr><td class="era">100–400 CE<br><span style="font-size:9px;opacity:.6">Late Antique</span></td><td><span class="pill p-mes">Parthian then Sassanid Persia controls region.</span></td><td><span class="pill p-lev">Jewish diaspora after destruction of Temple 70 CE. Christianity spreads from here.</span></td><td><span class="pill p-per">Sassanid Empire founded 224 CE. Rivals Rome/Byzantium for centuries.</span></td><td><span class="pill p-gre">Roman province. Coptic Christianity spreads.</span></td><td><span class="pill p-gre">Roman province. Neo-Platonism (Plotinus). Christian theology debated.</span></td><td><span class="pill p-rom">Pax Romana continues then crisis (3rd century). Edict of Milan 313 CE — Christianity legalized. Empire splits 285 CE.</span></td><td><span class="pill p-byz">Constantinople founded 330 CE as new capital of Eastern Empire.</span></td><td><span class="pill p-ara">Pre-Islamic Arabia. Tribal. Mecca grows as trade hub.</span></td><td><span class="pill p-eur">Germanic migrations intensify. Franks, Visigoths, Vandals move into Roman territory. Belgica Roman.</span></td><td><span class="pill p-chi">Gupta Empire in India (golden age). Han collapses 220 CE. Three Kingdoms China.</span></td></tr><tr><td class="era">400–600 CE<br><span style="font-size:9px;opacity:.6">Late Antique</span></td><td><span class="pill p-mes">Sassanid Persian control.</span></td><td><span class="pill p-lev">Byzantine and then contested with Sassanids.</span></td><td><span class="pill p-per">Sassanid Empire peaks. Wars with Byzantium exhaust both empires.</span></td><td><span class="pill p-gre">Byzantine Egypt. Monophysite Christianity (Coptic church splits from Rome).</span></td><td><span class="pill p-gre">Byzantine territory. Justinian reconquers briefly.</span></td><td><span class="pill p-rom">Western Roman Empire falls 476 CE. Odoacer deposes last emperor.</span></td><td><span class="pill p-byz">Eastern Empire survives. Justinian I (527–565) reconquers Italy, N. Africa. Hagia Sophia built 537 CE.</span></td><td><span class="pill p-ara">Arabia: tribal. Mecca trade grows. Muhammad born ~570 CE.</span></td><td><span class="pill p-eur">Frankish kingdom consolidates (Clovis 481–511 CE). Visigoths in Spain. Anglo-Saxons in Britain. Belgium = Frankish.</span></td><td><span class="pill p-chi">Gupta Empire declines. Sui dynasty reunifies China 581 CE.</span></td></tr><tr><td class="era">600–800 CE<br><span style="font-size:9px;opacity:.6">Medieval</span></td><td><span class="pill p-mes">Islamic conquest 636–637 CE. Baghdad founded 762 CE — Abbasid capital.</span></td><td><span class="pill p-lev">Islamic conquest of Syria/Palestine 636–640 CE. Jerusalem taken.</span></td><td><span class="pill p-per">Islamic conquest destroys Sassanid Empire 651 CE. Islam replaces Zoroastrianism gradually.</span></td><td><span class="pill p-gre">Islamic conquest 641 CE. Arabic replaces Greek.</span></td><td><span class="pill p-gre">Byzantine territory. Constant Arab raids on Constantinople.</span></td><td></td><td><span class="pill p-byz">Arab sieges of Constantinople (674–678, 717–718) repelled. Byzantine power shrinks but survives.</span></td><td><span class="pill p-ara">Muhammad's Hijra 622 CE — Islamic calendar starts. Quran compiled. Rashidun Caliphate. Umayyad Caliphate (661). Islam spreads from Spain to Central Asia.</span></td><td><span class="pill p-eur">Frankish empire grows. Charles Martel stops Arab advance at Tours 732 CE. Charlemagne crowned 800 CE. Belgium = heart of Carolingian empire.</span></td><td><span class="pill p-chi">Tang dynasty China — cosmopolitan golden age. Islam reaches India's coasts.</span></td></tr><tr><td class="era">800–1000 CE<br><span style="font-size:9px;opacity:.6">Medieval</span></td><td><span class="pill p-mes">Abbasid Caliphate. Baghdad: world's largest city. House of Wisdom — mathematics, astronomy, philosophy.</span></td><td><span class="pill p-lev">Under Abbasid Caliphate.</span></td><td><span class="pill p-per">Abbasid rule. Persian culture resurges within Islam (poets, scientists).</span></td><td><span class="pill p-gre">Abbasid then Tulunid governors.</span></td><td><span class="pill p-gre">Byzantine territory, contested with Bulgars in north.</span></td><td></td><td><span class="pill p-byz">Macedonian dynasty. Byzantine golden age. Missionaries Christianize Slavs (Cyrillic alphabet). Bulgaria converted.</span></td><td><span class="pill p-ara">Abbasid Caliphate peaks. Al-Khwarizmi invents algebra ~820 CE. Fragmentation begins.</span></td><td><span class="pill p-eur">Treaty of Verdun 843 — Carolingian empire splits (France/Germany/middle). Viking raids devastate coasts. Belgium at fracture line. England unified under Alfred the Great ~880s.</span></td><td><span class="pill p-chi">Song dynasty China begins 960 CE. Gunpowder weapons. Block printing.</span></td></tr><tr><td class="era">1000–1200 CE<br><span style="font-size:9px;opacity:.6">Medieval</span></td><td><span class="pill p-mes">Seljuk Turks control region after 1055 CE.</span></td><td><span class="pill p-lev">Crusaders capture Jerusalem 1099 CE. Crusader states established.</span></td><td><span class="pill p-per">Seljuk Empire dominates. Omar Khayyam writes poetry &amp; calculates solar year ~1079 CE.</span></td><td><span class="pill p-gre">Fatimid Caliphate (Shia). Saladin takes power 1171 CE.</span></td><td><span class="pill p-gre">Byzantine territory shrinking. Seljuk victory at Manzikert 1071 — Anatolia lost.</span></td><td></td><td><span class="pill p-byz">Crisis after Manzikert. Anatolia falls to Seljuks. Appeals to Rome trigger Crusades.</span></td><td><span class="pill p-ara">Abbasid Caliphate nominal. Seljuks hold real power. Crusades begin 1096 CE.</span></td><td><span class="pill p-eur">William conquers England 1066 CE. Holy Roman Empire vs Papacy (investiture controversy). Medieval Church at peak. Bruges &amp; Ghent rise as trading hubs.</span></td><td><span class="pill p-chi">Song China — paper money, compasses, printing. Khmer Empire (Angkor Wat 1113 CE). Japan: samurai culture.</span></td></tr><tr><td class="era">1200–1350 CE<br><span style="font-size:9px;opacity:.6">Medieval</span></td><td><span class="pill p-mes">Mongols destroy Baghdad 1258 CE — end of Abbasid Caliphate. Catastrophic.</span></td><td><span class="pill p-lev">Crusader states fall. Saladin retakes Jerusalem 1187 CE. Mamluks stop Mongols.</span></td><td><span class="pill p-per">Mongol invasion devastates Persia 1220s. Il-Khanate rules.</span></td><td><span class="pill p-gre">Mamluk Sultanate. Stops Mongols at Ain Jalut 1260 CE.</span></td><td><span class="pill p-gre">Latin Empire after 1204 Crusader sack of Constantinople. Byzantine restoration 1261.</span></td><td></td><td><span class="pill p-byz">Constantinople sacked by Crusaders 1204 CE. Byzantine Empire restored 1261 CE but severely weakened.</span></td><td><span class="pill p-ara">Mongols destroy Baghdad. Islam survives via Mamluks and later Ottomans.</span></td><td><span class="pill p-eur">Magna Carta 1215 (England). Mongols reach Poland/Hungary 1241. Black Death begins 1347. Hundred Years War (England vs France) begins 1337. Flemish cities (Belgium) at peak of cloth trade.</span></td><td><span class="pill p-chi">Mongol Empire — largest contiguous empire ever. Kublai Khan rules China (Yuan dynasty). Marco Polo travels.</span></td></tr><tr><td class="era">1350–1453 CE<br><span style="font-size:9px;opacity:.6">Medieval→Early Modern</span></td><td><span class="pill p-mes">Timur (Tamerlane) devastates region 1400–1401.</span></td><td><span class="pill p-lev">Mamluk control. Trade routes shift.</span></td><td><span class="pill p-per">Timurid Empire after Tamerlane. Persian arts &amp; poetry flourish.</span></td><td><span class="pill p-gre">Mamluk Sultanate continues.</span></td><td><span class="pill p-gre">Byzantine rump state. Ottoman pressure increases decade by decade.</span></td><td></td><td><span class="pill p-byz">Byzantine Empire reduced to Constantinople and fragments. Union with Rome attempted to get Western help — fails. Ottoman Turks surround city.</span></td><td><span class="pill p-ara">Ottoman Empire rises in Anatolia. Ottomans cross into Europe (Balkans). Islam spreads into SE Europe.</span></td><td><span class="pill p-eur">Hundred Years War ends 1453. Joan of Arc 1429–1431. Habsburg dynasty consolidates. Gutenberg printing press ~1440. Belgium = Habsburg Low Countries.</span></td><td><span class="pill p-chi">Ming dynasty China (from 1368). Zheng He's voyages 1405–1433. Joseon Korea. Japan: Ashikaga shogunate.</span></td></tr><tr><td class="era">1453 CE<br><span style="font-size:9px;opacity:.6">Early Modern</span></td><td><span class="pill p-mes">Under Ottoman control.</span></td><td><span class="pill p-lev">Ottoman expansion continues.</span></td><td></td><td></td><td><span class="pill p-gre">Constantinople falls to Ottomans 21 May 1453.</span></td><td></td><td><span class="pill p-byz">Fall of Constantinople — end of Byzantine Empire. Last emperor Constantine XI dies defending walls. Hagia Sophia becomes mosque.</span></td><td><span class="pill p-ara">Ottoman Sultan Mehmed II conquers Constantinople. Ottoman Empire now dominant power in eastern Mediterranean.</span></td><td><span class="pill p-eur">News of fall shocks Europe. Fuels desire for new sea routes to Asia → Age of Exploration begins.</span></td><td></td></tr></tbody>
+</table>
+</div>
+
+<script>
+const rows=[
+{era:"c.3500–3000 BCE",age:"Ancient",mes:"Sumerian city-states emerge (Uruk, Ur, Eridu). Cuneiform writing invented. First temples (ziggurats).",lev:"Early Canaanite settlements. Byblos active as trading port.",per:"Proto-Elamite civilization in Susa.",egy:"Pre-dynastic Egypt. Upper & Lower Egypt. Hieroglyphic writing develops.",gre:"",rom:"",byz:"",ara:"",eur:"Megalithic monuments (Stonehenge begun ~3000 BCE). Copper Age Europe.",asi:"Indus Valley civilization begins (Harappa, Mohenjo-daro). Early Chinese Neolithic cultures."},
+{era:"c.3000–2350 BCE",age:"Ancient",mes:"Early Dynastic period. City-states war. Epic of Gilgamesh origins. Sumer at peak.",lev:"Bronze Age Canaan. Trade with Egypt and Mesopotamia.",per:"Elamite kingdom flourishes.",egy:"Old Kingdom: great pyramids of Giza (~2560 BCE). Pharaoh as god-king.",gre:"Early Bronze Age Aegean. Cycladic culture.",rom:"",byz:"",ara:"",eur:"Bell-beaker culture spreads. Stonehenge evolves.",asi:"Indus Valley at peak. Earliest Chinese writing (oracle bones era approaching)."},
+{era:"c.2350–2100 BCE",age:"Ancient",mes:"Akkadian Empire (Sargon of Akkad) — first true empire. Collapses ~2154 BCE. Ur III dynasty rises.",lev:"Canaanite city-states under Akkadian influence.",per:"Akkadian dominance over Elam.",egy:"First Intermediate Period. Central power weakens.",gre:"",rom:"",byz:"",ara:"",eur:"",asi:""},
+{era:"c.2100–1700 BCE",age:"Ancient",mes:"Ur III dynasty (Sumerian renaissance). Falls to Amorites. Old Babylonian period begins.",lev:"Abraham tradition (biblical). Amorite migrations reshape Levant.",per:"Elamites sack Ur ~2004 BCE.",egy:"Middle Kingdom: reunification, stability, arts flourish.",gre:"Middle Bronze Age. Minoan Crete at peak.",rom:"",byz:"",ara:"",eur:"Bronze Age Europe. Nordic Bronze Age begins.",asi:"Indus Valley declines. Vedic peoples enter India."},
+{era:"c.1700–1200 BCE",age:"Ancient",mes:"Hammurabi of Babylon (~1754 BCE) — famous law code. Hittites sack Babylon ~1595 BCE. Assyria rises.",lev:"Exodus tradition (debated ~1300–1200 BCE). Ugarit flourishes. Phoenician alphabet develops.",per:"Hittite empire rivals Egypt. Battle of Kadesh ~1274 BCE.",egy:"New Kingdom: Thutmose III, Akhenaten (monotheism), Ramesses II. Egypt at peak power.",gre:"Mycenaean Greece at peak. Linear B writing. Trojan War (~1200 BCE, traditional).",rom:"",byz:"",ara:"",eur:"Bronze Age collapse affects all Mediterranean ~1200 BCE.",asi:"Shang dynasty China. Vedic civilization spreads in India."},
+{era:"c.1200–800 BCE",age:"Ancient",mes:"Bronze Age collapse. Assyria re-emerges as dominant power.",lev:"Israel & Judah kingdoms form. King David ~1000 BCE, Solomon's Temple ~960 BCE. Phoenicians found Carthage ~814 BCE.",per:"",egy:"Third Intermediate Period. Egypt declines. Libyan and Nubian pharaohs.",gre:"Greek Dark Ages. Population collapse. Then: city-states re-emerge. Homer composes Iliad & Odyssey (~800 BCE).",rom:"Early Italian settlements. Proto-Roman Latins.",byz:"",ara:"",eur:"Iron Age Europe. Celtic cultures spread.",asi:"Zhou dynasty China begins ~1046 BCE. Iron Age India."},
+{era:"c.800–550 BCE",age:"Ancient",mes:"Neo-Assyrian Empire peaks — brutal, effective. Sack of Jerusalem 586 BCE (Babylonians). Babylon under Nebuchadnezzar II.",lev:"Assyria destroys Israel 722 BCE. Babylon destroys Judah 586 BCE. Jewish exile in Babylon.",per:"Median Empire. Cyrus II prepares to unify Persia.",egy:"Late Period. Assyrian invasion. Then briefly independent.",gre:"Greek city-states flourish. Colonization across Mediterranean. Athens, Sparta, Corinth rise. Olympic games 776 BCE.",rom:"Rome founded (traditional 753 BCE). Kingdom of Rome. Etruscan influence.",byz:"",ara:"",eur:"Celtic Iron Age peaks. Hallstatt culture.",asi:"Spring & Autumn period China. Confucius born ~551 BCE. Buddha born ~563 BCE."},
+{era:"c.550–330 BCE",age:"Classical",mes:"Achaemenid Persia rules Babylon after 539 BCE. Babylon declines.",lev:"Jews return from exile. Second Temple built ~515 BCE. Region under Persia.",per:"Achaemenid Empire (Cyrus, Darius, Xerxes) — largest empire yet. Zoroastrianism as state religion.",egy:"Under Persian rule (525 BCE). Brief independence. Alexander conquers 332 BCE.",gre:"Classical Athens: democracy, philosophy (Socrates, Plato, Aristotle). Persian Wars (Marathon 490, Thermopylae 480 BCE). Peloponnesian War. Philip II of Macedon unifies Greece.",rom:"Roman Republic. Twelve Tables law. Expansion in Italy. Gallic sack of Rome 390 BCE.",byz:"",ara:"",eur:"Gauls (Celts) dominant in West Europe. Germanic tribes in north.",asi:"Persian Wars touch Ionian Greeks. Warring States China. Maurya Empire forming in India."},
+{era:"c.330–100 BCE",age:"Classical",mes:"Alexander conquers Persia & Babylon 331 BCE. Seleucid Empire inherits region.",lev:"Under Alexander then Seleucids. Maccabean revolt ~165 BCE — Hanukkah origins.",per:"Seleucid Empire. Parthians (Arsacids) take Persia ~247 BCE onward.",egy:"Ptolemaic Kingdom (Greek rulers). Alexandria becomes world's greatest city. Library of Alexandria.",gre:"Hellenistic age. Greek culture spreads across Asia. Alexander's empire fragments.",rom:"Rome defeats Carthage (Punic Wars 264–146 BCE). Dominates Mediterranean. Late Republic tensions rise.",byz:"",ara:"",eur:"Rome conquers Gaul (by Caesar 58–50 BCE). Germanic tribes resist.",asi:"Maurya Empire (Ashoka ~268 BCE) — Buddhism spreads. Qin unifies China 221 BCE. Han dynasty 206 BCE."},
+{era:"c.100 BCE–100 CE",age:"Classical",mes:"Under Parthian Empire.",lev:"Roman province of Judaea. Jesus of Nazareth born ~6–4 BCE, crucified ~30 CE. Jewish revolts.",per:"Parthian Empire at peak. Wars with Rome.",egy:"Cleopatra VII — end of Ptolemies. Roman province after 30 BCE.",gre:"Roman province of Achaea. Greek culture dominates Roman intellectual life.",rom:"Julius Caesar assassinated 44 BCE. Augustus — first Emperor 27 BCE. Pax Romana begins. Roman Empire at height.",byz:"",ara:"Arabia: tribal confederacies. Nabataean kingdom (Petra).",eur:"Roman Gaul, Britannia occupied 43 CE. Germania resists (Teutoburg Forest 9 CE). Belgium = Gallia Belgica.",asi:"Han dynasty China flourishes. Silk Road opens. Buddhism spreads to Southeast Asia."},
+{era:"100–400 CE",age:"Late Antique",mes:"Parthian then Sassanid Persia controls region.",lev:"Jewish diaspora after destruction of Temple 70 CE. Christianity spreads from here.",per:"Sassanid Empire founded 224 CE. Rivals Rome/Byzantium for centuries.",egy:"Roman province. Coptic Christianity spreads.",gre:"Roman province. Neo-Platonism (Plotinus). Christian theology debated.",rom:"Pax Romana continues then crisis (3rd century). Edict of Milan 313 CE — Christianity legalized. Empire splits 285 CE.",byz:"Constantinople founded 330 CE as new capital of Eastern Empire.",ara:"Pre-Islamic Arabia. Tribal. Mecca grows as trade hub.",eur:"Germanic migrations intensify. Franks, Visigoths, Vandals move into Roman territory. Belgica Roman.",asi:"Gupta Empire in India (golden age). Han collapses 220 CE. Three Kingdoms China."},
+{era:"400–600 CE",age:"Late Antique",mes:"Sassanid Persian control.",lev:"Byzantine and then contested with Sassanids.",per:"Sassanid Empire peaks. Wars with Byzantium exhaust both empires.",egy:"Byzantine Egypt. Monophysite Christianity (Coptic church splits from Rome).",gre:"Byzantine territory. Justinian reconquers briefly.",rom:"Western Roman Empire falls 476 CE. Odoacer deposes last emperor.",byz:"Eastern Empire survives. Justinian I (527–565) reconquers Italy, N. Africa. Hagia Sophia built 537 CE.",ara:"Arabia: tribal. Mecca trade grows. Muhammad born ~570 CE.",eur:"Frankish kingdom consolidates (Clovis 481–511 CE). Visigoths in Spain. Anglo-Saxons in Britain. Belgium = Frankish.",asi:"Gupta Empire declines. Sui dynasty reunifies China 581 CE."},
+{era:"600–800 CE",age:"Medieval",mes:"Islamic conquest 636–637 CE. Baghdad founded 762 CE — Abbasid capital.",lev:"Islamic conquest of Syria/Palestine 636–640 CE. Jerusalem taken.",per:"Islamic conquest destroys Sassanid Empire 651 CE. Islam replaces Zoroastrianism gradually.",egy:"Islamic conquest 641 CE. Arabic replaces Greek.",gre:"Byzantine territory. Constant Arab raids on Constantinople.",rom:"",byz:"Arab sieges of Constantinople (674–678, 717–718) repelled. Byzantine power shrinks but survives.",ara:"Muhammad's Hijra 622 CE — Islamic calendar starts. Quran compiled. Rashidun Caliphate. Umayyad Caliphate (661). Islam spreads from Spain to Central Asia.",eur:"Frankish empire grows. Charles Martel stops Arab advance at Tours 732 CE. Charlemagne crowned 800 CE. Belgium = heart of Carolingian empire.",asi:"Tang dynasty China — cosmopolitan golden age. Islam reaches India's coasts."},
+{era:"800–1000 CE",age:"Medieval",mes:"Abbasid Caliphate. Baghdad: world's largest city. House of Wisdom — mathematics, astronomy, philosophy.",lev:"Under Abbasid Caliphate.",per:"Abbasid rule. Persian culture resurges within Islam (poets, scientists).",egy:"Abbasid then Tulunid governors.",gre:"Byzantine territory, contested with Bulgars in north.",rom:"",byz:"Macedonian dynasty. Byzantine golden age. Missionaries Christianize Slavs (Cyrillic alphabet). Bulgaria converted.",ara:"Abbasid Caliphate peaks. Al-Khwarizmi invents algebra ~820 CE. Fragmentation begins.",eur:"Treaty of Verdun 843 — Carolingian empire splits (France/Germany/middle). Viking raids devastate coasts. Belgium at fracture line. England unified under Alfred the Great ~880s.",asi:"Song dynasty China begins 960 CE. Gunpowder weapons. Block printing."},
+{era:"1000–1200 CE",age:"Medieval",mes:"Seljuk Turks control region after 1055 CE.",lev:"Crusaders capture Jerusalem 1099 CE. Crusader states established.",per:"Seljuk Empire dominates. Omar Khayyam writes poetry & calculates solar year ~1079 CE.",egy:"Fatimid Caliphate (Shia). Saladin takes power 1171 CE.",gre:"Byzantine territory shrinking. Seljuk victory at Manzikert 1071 — Anatolia lost.",rom:"",byz:"Crisis after Manzikert. Anatolia falls to Seljuks. Appeals to Rome trigger Crusades.",ara:"Abbasid Caliphate nominal. Seljuks hold real power. Crusades begin 1096 CE.",eur:"William conquers England 1066 CE. Holy Roman Empire vs Papacy (investiture controversy). Medieval Church at peak. Bruges & Ghent rise as trading hubs.",asi:"Song China — paper money, compasses, printing. Khmer Empire (Angkor Wat 1113 CE). Japan: samurai culture."},
+{era:"1200–1350 CE",age:"Medieval",mes:"Mongols destroy Baghdad 1258 CE — end of Abbasid Caliphate. Catastrophic.",lev:"Crusader states fall. Saladin retakes Jerusalem 1187 CE. Mamluks stop Mongols.",per:"Mongol invasion devastates Persia 1220s. Il-Khanate rules.",egy:"Mamluk Sultanate. Stops Mongols at Ain Jalut 1260 CE.",gre:"Latin Empire after 1204 Crusader sack of Constantinople. Byzantine restoration 1261.",rom:"",byz:"Constantinople sacked by Crusaders 1204 CE. Byzantine Empire restored 1261 CE but severely weakened.",ara:"Mongols destroy Baghdad. Islam survives via Mamluks and later Ottomans.",eur:"Magna Carta 1215 (England). Mongols reach Poland/Hungary 1241. Black Death begins 1347. Hundred Years War (England vs France) begins 1337. Flemish cities (Belgium) at peak of cloth trade.",asi:"Mongol Empire — largest contiguous empire ever. Kublai Khan rules China (Yuan dynasty). Marco Polo travels."},
+{era:"1350–1453 CE",age:"Medieval→Early Modern",mes:"Timur (Tamerlane) devastates region 1400–1401.",lev:"Mamluk control. Trade routes shift.",per:"Timurid Empire after Tamerlane. Persian arts & poetry flourish.",egy:"Mamluk Sultanate continues.",gre:"Byzantine rump state. Ottoman pressure increases decade by decade.",rom:"",byz:"Byzantine Empire reduced to Constantinople and fragments. Union with Rome attempted to get Western help — fails. Ottoman Turks surround city.",ara:"Ottoman Empire rises in Anatolia. Ottomans cross into Europe (Balkans). Islam spreads into SE Europe.",eur:"Hundred Years War ends 1453. Joan of Arc 1429–1431. Habsburg dynasty consolidates. Gutenberg printing press ~1440. Belgium = Habsburg Low Countries.",asi:"Ming dynasty China (from 1368). Zheng He's voyages 1405–1433. Joseon Korea. Japan: Ashikaga shogunate."},
+{era:"1453 CE",age:"Early Modern",mes:"Under Ottoman control.",lev:"Ottoman expansion continues.",per:"",egy:"",gre:"Constantinople falls to Ottomans 21 May 1453.",rom:"",byz:"Fall of Constantinople — end of Byzantine Empire. Last emperor Constantine XI dies defending walls. Hagia Sophia becomes mosque.",ara:"Ottoman Sultan Mehmed II conquers Constantinople. Ottoman Empire now dominant power in eastern Mediterranean.",eur:"News of fall shocks Europe. Fuels desire for new sea routes to Asia → Age of Exploration begins.",asi:""}
+];
+
+const ages=[...new Set(rows.map(r=>r.age))];
+let activeAge=null;
+
+function pill(txt,cls){return txt?`<span class="pill ${cls}">${txt}</span>`:''}
+function cell(txt,cls){
+  if(!txt)return'<td></td>';
+  return`<td>${pill(txt,cls)}</td>`;
+}
+
+function render(){
+  const tbody=document.getElementById('tbody');
+  tbody.innerHTML='';
+  rows.filter(r=>!activeAge||r.age===activeAge).forEach(r=>{
+    const tr=document.createElement('tr');
+    tr.innerHTML=`<td class="era">${r.era}<br><span style="font-size:9px;opacity:.6">${r.age}</span></td>`+
+      cell(r.mes,'p-mes')+cell(r.lev,'p-lev')+cell(r.per,'p-per')+
+      cell(r.egy,'p-gre')+cell(r.gre,'p-gre')+cell(r.rom,'p-rom')+
+      cell(r.byz,'p-byz')+cell(r.ara,'p-ara')+cell(r.eur,'p-eur')+cell(r.asi,'p-chi');
+    tbody.appendChild(tr);
+  });
+}
+
+function renderFilters(){
+  const bar=document.getElementById('filters');
+  bar.innerHTML='';
+  const all=document.createElement('button');
+  all.className='fb active';all.textContent='All eras';
+  all.onclick=()=>{activeAge=null;document.querySelectorAll('.fb').forEach(b=>b.classList.remove('active'));all.classList.add('active');render()};
+  bar.appendChild(all);
+  ages.forEach(a=>{
+    const b=document.createElement('button');
+    b.className='fb';b.textContent=a;
+    b.onclick=()=>{activeAge=a;document.querySelectorAll('.fb').forEach(x=>x.classList.remove('active'));b.classList.add('active');render()};
+    bar.appendChild(b);
+  });
+}
+
+renderFilters();render();
+</script>
+
+
+</body></html>
